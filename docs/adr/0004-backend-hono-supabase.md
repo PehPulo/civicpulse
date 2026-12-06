@@ -14,6 +14,6 @@ Butuh backend nyata (data bersama antarperangkat, foto, login instansi) yang bis
 
 ## Konsekuensi
 
-- ➕ Free tier cukup untuk lomba; deploy dari repo yang sama.
+- ➕ Free tier cukup untuk tahap prototipe; deploy dari repo yang sama.
 - ➕ Route mudah dites lewat `app.request()` tanpa server (lihat `apps/api/test`).
 - ➖ Cold start beberapa ratus ms; diterima.

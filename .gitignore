@@ -9,12 +9,12 @@ coverage/
 .env.*
 !.env.example
 
-# Catatan internal & materi lomba (lokal saja)
+# Catatan internal (lokal saja)
 Civicpulse.md
 info.md
 prd_ujistandar_v2.md
 dashboard.png
-PPT Technical Meeting MIA 2026.pdf
+PPT Technical Meeting*.pdf
 
 # Cache model AI lokal
 ml/.cache/

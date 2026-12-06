@@ -4,10 +4,10 @@
 
 **Setiap laporan warga punya konteks, prioritas yang bisa dijelaskan, dan bukti penyelesaian dari warga sendiri.**
 
-![Thumbnail CivicPulse](submission/thumbnail-civicpulse.png)
+![Thumbnail CivicPulse](docs/thumbnail-civicpulse.png)
 
-Web In Action, Multimedia In Action 2026 · Tema *Designing Digital Futures: Powering Public Transparency*
-Subtema **Civic Reporting & Accountability**, didukung **Data-Driven Decision Support**
+Platform pelaporan warga untuk **transparansi dan akuntabilitas layanan publik**,
+didukung **pengambilan keputusan berbasis data** dan AI yang dapat dijelaskan
 
 [![CI](https://github.com/PehPulo/civicpulse/actions/workflows/ci.yml/badge.svg)](https://github.com/PehPulo/civicpulse/actions/workflows/ci.yml)
 ![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white)
@@ -31,7 +31,7 @@ Subtema **Civic Reporting & Accountability**, didukung **Data-Driven Decision Su
 </div>
 
 > [!IMPORTANT]
-> **Untuk juri: semua akun memakai password yang sama → `civicpulse2026`**
+> **Akun demo: semua akun memakai password yang sama → `civicpulse2026`**
 >
 > | Tingkat | Username | Password | Langsung buka |
 > | :-- | :-- | :-- | :-- |
@@ -81,19 +81,19 @@ dari warga. **CivicPulse** menjawabnya dengan tiga hal:
 | 2 | **Prioritas yang bisa dijelaskan** | Skor 0–100 dari rumus terbuka, lengkap dengan rincian poin tiap faktor dan kalimat "kenapa" |
 | 3 | **Selesai dibuktikan warga** | Klaim selesai dari instansi baru sah setelah ≥ 3 warga sekitar memverifikasi dengan foto berlokasi (radius 200 m) |
 
-### Nilai jual untuk Web In Action
+### Apa yang membuatnya berbeda
 
 CivicPulse bukan hanya halaman peta atau mockup. Ini alur layanan yang dapat dicoba dari dua sisi: warga mengirim dan
 melacak laporan tanpa akun, sementara petugas bekerja lewat panel kab/kota, provinsi, dan pusat. Data, rumus, status,
 dan cara verifikasinya dijelaskan agar keputusan yang dihasilkan dapat diperiksa.
 
-| Aspek penilaian penyisihan WIA | Bobot | Bukti di CivicPulse |
-| :-- | --: | :-- |
-| **Fungsionalitas** | 25% | Form laporan, kode pelacakan, dukungan warga, peta, dasbor, panel kerja berjenjang, dan verifikasi penyelesaian. |
-| **Orisinalitas** | 20% | Skor menggabungkan risiko serta kerentanan sosial; fitur **Wilayah Senyap** menyorot tempat berisiko tinggi dengan sedikit laporan. |
-| **Desain** | 20% | Alur berorientasi ponsel, peta dan dashboard, status terbaca, identitas visual sendiri, serta screenshot untuk desktop dan HP. |
-| **Konten dan informasi** | 20% | Rumus, sumber data, periode, batasan, dokumentasi arsitektur, API, AI, dan evaluasi model dipublikasikan. |
-| **Kesesuaian tema** | 15% | Pelaporan dan bukti tindak lanjut memperkuat transparansi layanan publik; data wilayah membantu keputusan berbasis bukti. |
+| Aspek | Bukti di CivicPulse |
+| :-- | :-- |
+| **Fungsionalitas end-to-end** | Form laporan, kode pelacakan, dukungan warga, peta, dasbor, panel kerja berjenjang, dan verifikasi penyelesaian. |
+| **Prioritas yang adil** | Skor menggabungkan risiko serta kerentanan sosial; fitur **Wilayah Senyap** menyorot tempat berisiko tinggi dengan sedikit laporan. |
+| **Desain** | Alur berorientasi ponsel, peta dan dashboard, status terbaca, identitas visual sendiri, serta tampilan desktop dan HP. |
+| **Keterbukaan** | Rumus, sumber data, periode, batasan, dokumentasi arsitektur, API, AI, dan evaluasi model dipublikasikan. |
+| **Transparansi publik** | Pelaporan dan bukti tindak lanjut memperkuat transparansi layanan publik; data wilayah membantu keputusan berbasis bukti. |
 
 Poin pembeda utamanya adalah rantai akuntabilitas: **laporan → konteks → prioritas → tindak lanjut → bukti warga**. AI membantu
 memahami foto dan menyusun bahasa, tetapi tidak mengambil alih keputusan publik.
@@ -136,7 +136,7 @@ dan 30 hari, lalu menghitung skor di server. Nilai skor buatan browser tidak dip
 status **Diterima** dan kode seperti `CP-2026-0417`; halaman hasil menunjukkan faktor penyumbang, alasan prioritas, dan
 tautan untuk melacak laporan.
 
-Screenshot alur: [form Lapor](submission/screenshots/alur/02-lapor.png), [hasil skor](submission/screenshots/alur/03-lapor-hasil-skor.png), [detail dan verifikasi](submission/screenshots/alur/04-detail-laporan.png), [lacak](submission/screenshots/alur/05-lacak.png), dan [form Lapor di HP](submission/screenshots/alur/10-lapor-hp.png).
+Screenshot alur: [form Lapor](docs/screenshots/alur/02-lapor.png), [hasil skor](docs/screenshots/alur/03-lapor-hasil-skor.png), [detail dan verifikasi](docs/screenshots/alur/04-detail-laporan.png), [lacak](docs/screenshots/alur/05-lacak.png), dan [form Lapor di HP](docs/screenshots/alur/10-lapor-hp.png).
 
 ### 3. Warga dan teman sekitar ikut memantau
 
@@ -174,140 +174,140 @@ Semua gambar di bawah diambil dari aplikasi yang berjalan, bukan mockup. Urutann
 
 |   |   |
 |:-:|:-:|
-| **Beranda bagian 1**<br>![Beranda bagian 1](submission/screenshots/lengkap/01-beranda-01.png) | **Beranda bagian 2**<br>![Beranda bagian 2](submission/screenshots/lengkap/01-beranda-02.png) |
-| **Beranda bagian 3**<br>![Beranda bagian 3](submission/screenshots/lengkap/01-beranda-03.png) | **Beranda bagian 4**<br>![Beranda bagian 4](submission/screenshots/lengkap/01-beranda-04.png) |
-| **Beranda bagian 5**<br>![Beranda bagian 5](submission/screenshots/lengkap/01-beranda-05.png) | **Beranda bagian 6**<br>![Beranda bagian 6](submission/screenshots/lengkap/01-beranda-06.png) |
-| **Beranda bagian 7**<br>![Beranda bagian 7](submission/screenshots/lengkap/01-beranda-07.png) | **Beranda bagian 8**<br>![Beranda bagian 8](submission/screenshots/lengkap/01-beranda-08.png) |
-| **Beranda bagian 9**<br>![Beranda bagian 9](submission/screenshots/lengkap/01-beranda-09.png) | **Beranda bagian 10**<br>![Beranda bagian 10](submission/screenshots/lengkap/01-beranda-10.png) |
+| **Beranda bagian 1**<br>![Beranda bagian 1](docs/screenshots/lengkap/01-beranda-01.png) | **Beranda bagian 2**<br>![Beranda bagian 2](docs/screenshots/lengkap/01-beranda-02.png) |
+| **Beranda bagian 3**<br>![Beranda bagian 3](docs/screenshots/lengkap/01-beranda-03.png) | **Beranda bagian 4**<br>![Beranda bagian 4](docs/screenshots/lengkap/01-beranda-04.png) |
+| **Beranda bagian 5**<br>![Beranda bagian 5](docs/screenshots/lengkap/01-beranda-05.png) | **Beranda bagian 6**<br>![Beranda bagian 6](docs/screenshots/lengkap/01-beranda-06.png) |
+| **Beranda bagian 7**<br>![Beranda bagian 7](docs/screenshots/lengkap/01-beranda-07.png) | **Beranda bagian 8**<br>![Beranda bagian 8](docs/screenshots/lengkap/01-beranda-08.png) |
+| **Beranda bagian 9**<br>![Beranda bagian 9](docs/screenshots/lengkap/01-beranda-09.png) | **Beranda bagian 10**<br>![Beranda bagian 10](docs/screenshots/lengkap/01-beranda-10.png) |
 
 ### 2. Warga mengirim laporan, langkah demi langkah
 
 |   |   |
 |:-:|:-:|
-| **1. Form lapor kosong**<br>![1. Form lapor kosong](submission/screenshots/lengkap/10-lapor-01-kosong.png) | **2. Unggah foto, AI membaca foto**<br>![2. Unggah foto, AI membaca foto](submission/screenshots/lengkap/10-lapor-02-foto-ai.png) |
-| **3. Saran kategori dari AI**<br>![3. Saran kategori dari AI](submission/screenshots/lengkap/10-lapor-03-kategori.png) | **4. Langkah lokasi**<br>![4. Langkah lokasi](submission/screenshots/lengkap/10-lapor-04-lokasi.png) |
-| **5. Lokasi terisi dari GPS**<br>![5. Lokasi terisi dari GPS](submission/screenshots/lengkap/10-lapor-05-lokasi-terisi.png) | **6. Isi judul & deskripsi**<br>![6. Isi judul & deskripsi](submission/screenshots/lengkap/10-lapor-06-isi-deskripsi.png) |
-| **7. Deskripsi asli warga**<br>![7. Deskripsi asli warga](submission/screenshots/lengkap/10-lapor-07-deskripsi-warga.png) | **8. "Rapikan dengan AI"**<br>![8. "Rapikan dengan AI"](submission/screenshots/lengkap/10-lapor-08-rapikan-ai.png) |
-| **9. Tinjau sebelum kirim**<br>![9. Tinjau sebelum kirim](submission/screenshots/lengkap/10-lapor-09-tinjau.png) | **10. Perkiraan skor prioritas**<br>![10. Perkiraan skor prioritas](submission/screenshots/lengkap/10-lapor-10-perkiraan-skor.png) |
+| **1. Form lapor kosong**<br>![1. Form lapor kosong](docs/screenshots/lengkap/10-lapor-01-kosong.png) | **2. Unggah foto, AI membaca foto**<br>![2. Unggah foto, AI membaca foto](docs/screenshots/lengkap/10-lapor-02-foto-ai.png) |
+| **3. Saran kategori dari AI**<br>![3. Saran kategori dari AI](docs/screenshots/lengkap/10-lapor-03-kategori.png) | **4. Langkah lokasi**<br>![4. Langkah lokasi](docs/screenshots/lengkap/10-lapor-04-lokasi.png) |
+| **5. Lokasi terisi dari GPS**<br>![5. Lokasi terisi dari GPS](docs/screenshots/lengkap/10-lapor-05-lokasi-terisi.png) | **6. Isi judul & deskripsi**<br>![6. Isi judul & deskripsi](docs/screenshots/lengkap/10-lapor-06-isi-deskripsi.png) |
+| **7. Deskripsi asli warga**<br>![7. Deskripsi asli warga](docs/screenshots/lengkap/10-lapor-07-deskripsi-warga.png) | **8. "Rapikan dengan AI"**<br>![8. "Rapikan dengan AI"](docs/screenshots/lengkap/10-lapor-08-rapikan-ai.png) |
+| **9. Tinjau sebelum kirim**<br>![9. Tinjau sebelum kirim](docs/screenshots/lengkap/10-lapor-09-tinjau.png) | **10. Perkiraan skor prioritas**<br>![10. Perkiraan skor prioritas](docs/screenshots/lengkap/10-lapor-10-perkiraan-skor.png) |
 
 ### 3. Laporan terkirim: kode lacak, skor, dan alasan
 
 |   |   |
 |:-:|:-:|
-| **Kode lacak CP-2026-5530 terbit**<br>![Kode lacak CP-2026-5530 terbit](submission/screenshots/lengkap/11-terkirim-1-kode.png) | **Rincian skor & alasan**<br>![Rincian skor & alasan](submission/screenshots/lengkap/11-terkirim-2-skor-alasan.png) |
-| **Tautan lacak & langkah berikutnya**<br>![Tautan lacak & langkah berikutnya](submission/screenshots/lengkap/11-terkirim-3-bawah.png) |   |
+| **Kode lacak CP-2026-5530 terbit**<br>![Kode lacak CP-2026-5530 terbit](docs/screenshots/lengkap/11-terkirim-1-kode.png) | **Rincian skor & alasan**<br>![Rincian skor & alasan](docs/screenshots/lengkap/11-terkirim-2-skor-alasan.png) |
+| **Tautan lacak & langkah berikutnya**<br>![Tautan lacak & langkah berikutnya](docs/screenshots/lengkap/11-terkirim-3-bawah.png) |   |
 
 ### 4. Melacak laporan tanpa akun
 
 |   |   |
 |:-:|:-:|
-| **Halaman Lacak**<br>![Halaman Lacak](submission/screenshots/lengkap/20-lacak-1-kosong.png) | **Ketik kode laporan**<br>![Ketik kode laporan](submission/screenshots/lengkap/20-lacak-2-ketik-kode.png) |
-| **Hasil: status & detail**<br>![Hasil: status & detail](submission/screenshots/lengkap/20-lacak-3-hasil.png) | **Hasil bagian bawah**<br>![Hasil bagian bawah](submission/screenshots/lengkap/20-lacak-4-hasil-bawah.png) |
-| **Detail laporan (atas)**<br>![Detail laporan (atas)](submission/screenshots/lengkap/21-detail-laporan-baru-01.png) | **Detail laporan (tengah)**<br>![Detail laporan (tengah)](submission/screenshots/lengkap/21-detail-laporan-baru-02.png) |
-| **Detail laporan (bawah)**<br>![Detail laporan (bawah)](submission/screenshots/lengkap/21-detail-laporan-baru-03.png) | **Warga lain menekan "Saya juga mengalami"**<br>![Warga lain menekan "Saya juga mengalami"](submission/screenshots/lengkap/22-dukung-saya-juga.png) |
+| **Halaman Lacak**<br>![Halaman Lacak](docs/screenshots/lengkap/20-lacak-1-kosong.png) | **Ketik kode laporan**<br>![Ketik kode laporan](docs/screenshots/lengkap/20-lacak-2-ketik-kode.png) |
+| **Hasil: status & detail**<br>![Hasil: status & detail](docs/screenshots/lengkap/20-lacak-3-hasil.png) | **Hasil bagian bawah**<br>![Hasil bagian bawah](docs/screenshots/lengkap/20-lacak-4-hasil-bawah.png) |
+| **Detail laporan (atas)**<br>![Detail laporan (atas)](docs/screenshots/lengkap/21-detail-laporan-baru-01.png) | **Detail laporan (tengah)**<br>![Detail laporan (tengah)](docs/screenshots/lengkap/21-detail-laporan-baru-02.png) |
+| **Detail laporan (bawah)**<br>![Detail laporan (bawah)](docs/screenshots/lengkap/21-detail-laporan-baru-03.png) | **Warga lain menekan "Saya juga mengalami"**<br>![Warga lain menekan "Saya juga mengalami"](docs/screenshots/lengkap/22-dukung-saya-juga.png) |
 
 ### 5. Laporan masuk ke admin kab/kota dan ditindaklanjuti
 
 |   |   |
 |:-:|:-:|
-| **Login admin (username + password)**<br>![Login admin (username + password)](submission/screenshots/lengkap/70-instansi-1-login-terisi.png) | **Ringkasan hari ini**<br>![Ringkasan hari ini](submission/screenshots/lengkap/70-instansi-2-masuk-ringkasan.png) |
-| **Laporan baru di antrean**<br>![Laporan baru di antrean](submission/screenshots/lengkap/71-antrean-laporan-masuk.png) | **Buka laporan**<br>![Buka laporan](submission/screenshots/lengkap/72-tindak-1-buka-laporan.png) |
-| **Alasan skor & analisis foto**<br>![Alasan skor & analisis foto](submission/screenshots/lengkap/72-tindak-detail-01.png) | **Saran AI & CCTV publik terdekat**<br>![Saran AI & CCTV publik terdekat](submission/screenshots/lengkap/72-tindak-detail-02.png) |
-| **Panel tindakan petugas**<br>![Panel tindakan petugas](submission/screenshots/lengkap/72-tindak-detail-03.png) | **Status: klaim selesai**<br>![Status: klaim selesai](submission/screenshots/lengkap/73-panel-status-klaim-selesai.png) |
-| **Riwayat tindakan tercatat**<br>![Riwayat tindakan tercatat](submission/screenshots/lengkap/74-panel-riwayat-tindakan.png) |   |
+| **Login admin (username + password)**<br>![Login admin (username + password)](docs/screenshots/lengkap/70-instansi-1-login-terisi.png) | **Ringkasan hari ini**<br>![Ringkasan hari ini](docs/screenshots/lengkap/70-instansi-2-masuk-ringkasan.png) |
+| **Laporan baru di antrean**<br>![Laporan baru di antrean](docs/screenshots/lengkap/71-antrean-laporan-masuk.png) | **Buka laporan**<br>![Buka laporan](docs/screenshots/lengkap/72-tindak-1-buka-laporan.png) |
+| **Alasan skor & analisis foto**<br>![Alasan skor & analisis foto](docs/screenshots/lengkap/72-tindak-detail-01.png) | **Saran AI & CCTV publik terdekat**<br>![Saran AI & CCTV publik terdekat](docs/screenshots/lengkap/72-tindak-detail-02.png) |
+| **Panel tindakan petugas**<br>![Panel tindakan petugas](docs/screenshots/lengkap/72-tindak-detail-03.png) | **Status: klaim selesai**<br>![Status: klaim selesai](docs/screenshots/lengkap/73-panel-status-klaim-selesai.png) |
+| **Riwayat tindakan tercatat**<br>![Riwayat tindakan tercatat](docs/screenshots/lengkap/74-panel-riwayat-tindakan.png) |   |
 
 ### 6. Warga melihat hasil dan membuktikan penyelesaian
 
 |   |   |
 |:-:|:-:|
-| **Lacak menampilkan status terbaru**<br>![Lacak menampilkan status terbaru](submission/screenshots/lengkap/75-warga-lacak-status-terbaru.png) | **Detail: klaim selesai**<br>![Detail: klaim selesai](submission/screenshots/lengkap/76-warga-detail-klaim-selesai.png) |
-| **Tanggapan resmi instansi**<br>![Tanggapan resmi instansi](submission/screenshots/lengkap/77-warga-tanggapan-instansi.png) | **Form verifikasi warga (foto bukti)**<br>![Form verifikasi warga (foto bukti)](submission/screenshots/lengkap/78-warga-form-verifikasi.png) |
-| **Linimasa lengkap**<br>![Linimasa lengkap](submission/screenshots/lengkap/79-warga-linimasa.png) |   |
+| **Lacak menampilkan status terbaru**<br>![Lacak menampilkan status terbaru](docs/screenshots/lengkap/75-warga-lacak-status-terbaru.png) | **Detail: klaim selesai**<br>![Detail: klaim selesai](docs/screenshots/lengkap/76-warga-detail-klaim-selesai.png) |
+| **Tanggapan resmi instansi**<br>![Tanggapan resmi instansi](docs/screenshots/lengkap/77-warga-tanggapan-instansi.png) | **Form verifikasi warga (foto bukti)**<br>![Form verifikasi warga (foto bukti)](docs/screenshots/lengkap/78-warga-form-verifikasi.png) |
+| **Linimasa lengkap**<br>![Linimasa lengkap](docs/screenshots/lengkap/79-warga-linimasa.png) |   |
 
 ### 7. Halaman publik: Peta, Dasbor, Metodologi (discroll penuh)
 
 |   |   |
 |:-:|:-:|
-| **Peta laporan 1**<br>![Peta laporan 1](submission/screenshots/lengkap/30-peta-01.png) | **Peta laporan 2**<br>![Peta laporan 2](submission/screenshots/lengkap/30-peta-02.png) |
-| **Dasbor akuntabilitas 1**<br>![Dasbor akuntabilitas 1](submission/screenshots/lengkap/40-dasbor-01.png) | **Dasbor akuntabilitas 2**<br>![Dasbor akuntabilitas 2](submission/screenshots/lengkap/40-dasbor-02.png) |
-| **Dasbor akuntabilitas 3**<br>![Dasbor akuntabilitas 3](submission/screenshots/lengkap/40-dasbor-03.png) | **Dasbor akuntabilitas 4**<br>![Dasbor akuntabilitas 4](submission/screenshots/lengkap/40-dasbor-04.png) |
-| **Metodologi 1**<br>![Metodologi 1](submission/screenshots/lengkap/50-metodologi-01.png) | **Metodologi 2**<br>![Metodologi 2](submission/screenshots/lengkap/50-metodologi-02.png) |
-| **Metodologi 3**<br>![Metodologi 3](submission/screenshots/lengkap/50-metodologi-03.png) | **Metodologi 4**<br>![Metodologi 4](submission/screenshots/lengkap/50-metodologi-04.png) |
-| **Metodologi 5**<br>![Metodologi 5](submission/screenshots/lengkap/50-metodologi-05.png) | **Metodologi 6**<br>![Metodologi 6](submission/screenshots/lengkap/50-metodologi-06.png) |
+| **Peta laporan 1**<br>![Peta laporan 1](docs/screenshots/lengkap/30-peta-01.png) | **Peta laporan 2**<br>![Peta laporan 2](docs/screenshots/lengkap/30-peta-02.png) |
+| **Dasbor akuntabilitas 1**<br>![Dasbor akuntabilitas 1](docs/screenshots/lengkap/40-dasbor-01.png) | **Dasbor akuntabilitas 2**<br>![Dasbor akuntabilitas 2](docs/screenshots/lengkap/40-dasbor-02.png) |
+| **Dasbor akuntabilitas 3**<br>![Dasbor akuntabilitas 3](docs/screenshots/lengkap/40-dasbor-03.png) | **Dasbor akuntabilitas 4**<br>![Dasbor akuntabilitas 4](docs/screenshots/lengkap/40-dasbor-04.png) |
+| **Metodologi 1**<br>![Metodologi 1](docs/screenshots/lengkap/50-metodologi-01.png) | **Metodologi 2**<br>![Metodologi 2](docs/screenshots/lengkap/50-metodologi-02.png) |
+| **Metodologi 3**<br>![Metodologi 3](docs/screenshots/lengkap/50-metodologi-03.png) | **Metodologi 4**<br>![Metodologi 4](docs/screenshots/lengkap/50-metodologi-04.png) |
+| **Metodologi 5**<br>![Metodologi 5](docs/screenshots/lengkap/50-metodologi-05.png) | **Metodologi 6**<br>![Metodologi 6](docs/screenshots/lengkap/50-metodologi-06.png) |
 
 ### 8. Tampilan HP
 
 **Beranda di HP, discroll dari atas sampai bawah**
 
 <p align="center">
-  <img src="submission/screenshots/lengkap/60-hp-beranda-01.png" width="185" alt="Beranda HP 1">
-  <img src="submission/screenshots/lengkap/60-hp-beranda-02.png" width="185" alt="Beranda HP 2">
-  <img src="submission/screenshots/lengkap/60-hp-beranda-03.png" width="185" alt="Beranda HP 3">
-  <img src="submission/screenshots/lengkap/60-hp-beranda-04.png" width="185" alt="Beranda HP 4">
-  <img src="submission/screenshots/lengkap/60-hp-beranda-05.png" width="185" alt="Beranda HP 5">
-  <img src="submission/screenshots/lengkap/60-hp-beranda-06.png" width="185" alt="Beranda HP 6">
-  <img src="submission/screenshots/lengkap/60-hp-beranda-07.png" width="185" alt="Beranda HP 7">
-  <img src="submission/screenshots/lengkap/60-hp-beranda-08.png" width="185" alt="Beranda HP 8">
+  <img src="docs/screenshots/lengkap/60-hp-beranda-01.png" width="185" alt="Beranda HP 1">
+  <img src="docs/screenshots/lengkap/60-hp-beranda-02.png" width="185" alt="Beranda HP 2">
+  <img src="docs/screenshots/lengkap/60-hp-beranda-03.png" width="185" alt="Beranda HP 3">
+  <img src="docs/screenshots/lengkap/60-hp-beranda-04.png" width="185" alt="Beranda HP 4">
+  <img src="docs/screenshots/lengkap/60-hp-beranda-05.png" width="185" alt="Beranda HP 5">
+  <img src="docs/screenshots/lengkap/60-hp-beranda-06.png" width="185" alt="Beranda HP 6">
+  <img src="docs/screenshots/lengkap/60-hp-beranda-07.png" width="185" alt="Beranda HP 7">
+  <img src="docs/screenshots/lengkap/60-hp-beranda-08.png" width="185" alt="Beranda HP 8">
 </p>
 
 **Lapor, Lacak, Detail, Dasbor, dan Peta di HP**
 
 <p align="center">
-  <img src="submission/screenshots/lengkap/61-hp-lapor-01.png" width="185" alt="Lapor HP 1">
-  <img src="submission/screenshots/lengkap/61-hp-lapor-02.png" width="185" alt="Lapor HP 2">
-  <img src="submission/screenshots/lengkap/62-hp-lacak-01.png" width="185" alt="Lacak HP 1">
-  <img src="submission/screenshots/lengkap/62-hp-lacak-02.png" width="185" alt="Lacak HP 2">
-  <img src="submission/screenshots/lengkap/63-hp-detail-01.png" width="185" alt="Detail HP 1">
-  <img src="submission/screenshots/lengkap/63-hp-detail-02.png" width="185" alt="Detail HP 2">
-  <img src="submission/screenshots/lengkap/63-hp-detail-03.png" width="185" alt="Detail HP 3">
-  <img src="submission/screenshots/lengkap/63-hp-detail-04.png" width="185" alt="Detail HP 4">
-  <img src="submission/screenshots/lengkap/64-hp-dasbor-01.png" width="185" alt="Dasbor HP 1">
-  <img src="submission/screenshots/lengkap/64-hp-dasbor-02.png" width="185" alt="Dasbor HP 2">
-  <img src="submission/screenshots/lengkap/64-hp-dasbor-03.png" width="185" alt="Dasbor HP 3">
-  <img src="submission/screenshots/lengkap/65-hp-peta-01.png" width="185" alt="Peta HP">
-  <img src="submission/screenshots/alur/09-beranda-hp.png" width="185" alt="Beranda HP">
-  <img src="submission/screenshots/alur/10-lapor-hp.png" width="185" alt="Lapor HP">
+  <img src="docs/screenshots/lengkap/61-hp-lapor-01.png" width="185" alt="Lapor HP 1">
+  <img src="docs/screenshots/lengkap/61-hp-lapor-02.png" width="185" alt="Lapor HP 2">
+  <img src="docs/screenshots/lengkap/62-hp-lacak-01.png" width="185" alt="Lacak HP 1">
+  <img src="docs/screenshots/lengkap/62-hp-lacak-02.png" width="185" alt="Lacak HP 2">
+  <img src="docs/screenshots/lengkap/63-hp-detail-01.png" width="185" alt="Detail HP 1">
+  <img src="docs/screenshots/lengkap/63-hp-detail-02.png" width="185" alt="Detail HP 2">
+  <img src="docs/screenshots/lengkap/63-hp-detail-03.png" width="185" alt="Detail HP 3">
+  <img src="docs/screenshots/lengkap/63-hp-detail-04.png" width="185" alt="Detail HP 4">
+  <img src="docs/screenshots/lengkap/64-hp-dasbor-01.png" width="185" alt="Dasbor HP 1">
+  <img src="docs/screenshots/lengkap/64-hp-dasbor-02.png" width="185" alt="Dasbor HP 2">
+  <img src="docs/screenshots/lengkap/64-hp-dasbor-03.png" width="185" alt="Dasbor HP 3">
+  <img src="docs/screenshots/lengkap/65-hp-peta-01.png" width="185" alt="Peta HP">
+  <img src="docs/screenshots/alur/09-beranda-hp.png" width="185" alt="Beranda HP">
+  <img src="docs/screenshots/alur/10-lapor-hp.png" width="185" alt="Lapor HP">
 </p>
 
 ### 9. Ringkasan alur warga
 
 |   |   |
 |:-:|:-:|
-| **Beranda**<br>![Beranda](submission/screenshots/alur/01-beranda.png) | **Lapor**<br>![Lapor](submission/screenshots/alur/02-lapor.png) |
-| **Hasil skor**<br>![Hasil skor](submission/screenshots/alur/03-lapor-hasil-skor.png) | **Detail + verifikasi**<br>![Detail + verifikasi](submission/screenshots/alur/04-detail-laporan.png) |
-| **Lacak**<br>![Lacak](submission/screenshots/alur/05-lacak.png) | **Peta**<br>![Peta](submission/screenshots/alur/06-peta.png) |
-| **Dasbor**<br>![Dasbor](submission/screenshots/alur/07-dasbor.png) | **Metodologi**<br>![Metodologi](submission/screenshots/alur/08-metodologi.png) |
+| **Beranda**<br>![Beranda](docs/screenshots/alur/01-beranda.png) | **Lapor**<br>![Lapor](docs/screenshots/alur/02-lapor.png) |
+| **Hasil skor**<br>![Hasil skor](docs/screenshots/alur/03-lapor-hasil-skor.png) | **Detail + verifikasi**<br>![Detail + verifikasi](docs/screenshots/alur/04-detail-laporan.png) |
+| **Lacak**<br>![Lacak](docs/screenshots/alur/05-lacak.png) | **Peta**<br>![Peta](docs/screenshots/alur/06-peta.png) |
+| **Dasbor**<br>![Dasbor](docs/screenshots/alur/07-dasbor.png) | **Metodologi**<br>![Metodologi](docs/screenshots/alur/08-metodologi.png) |
 
 ### 10. Admin Kab/Kota: semua menu
 
 |   |   |
 |:-:|:-:|
-| **Masuk panel**<br>![Masuk panel](submission/screenshots/alur/19-masuk-instansi.png) | **Ringkasan**<br>![Ringkasan](submission/screenshots/alur/20-kab-ringkasan.png) |
-| **Antrean**<br>![Antrean](submission/screenshots/alur/21-kab-antrean.png) | **Tindak lanjut**<br>![Tindak lanjut](submission/screenshots/alur/28-kab-tindak-lanjut.png) |
-| **Peta tugas**<br>![Peta tugas](submission/screenshots/alur/22-kab-peta.png) | **Rencana kerja regu**<br>![Rencana kerja regu](submission/screenshots/alur/23-kab-rencana.png) |
-| **Arahan atasan**<br>![Arahan atasan](submission/screenshots/alur/24-kab-supervisi.png) | **Estimasi anggaran**<br>![Estimasi anggaran](submission/screenshots/alur/25-kab-anggaran.png) |
-| **Kinerja & target**<br>![Kinerja & target](submission/screenshots/alur/26-kab-kinerja.png) | **Rekap & cetak**<br>![Rekap & cetak](submission/screenshots/alur/27-kab-rekap.png) |
+| **Masuk panel**<br>![Masuk panel](docs/screenshots/alur/19-masuk-instansi.png) | **Ringkasan**<br>![Ringkasan](docs/screenshots/alur/20-kab-ringkasan.png) |
+| **Antrean**<br>![Antrean](docs/screenshots/alur/21-kab-antrean.png) | **Tindak lanjut**<br>![Tindak lanjut](docs/screenshots/alur/28-kab-tindak-lanjut.png) |
+| **Peta tugas**<br>![Peta tugas](docs/screenshots/alur/22-kab-peta.png) | **Rencana kerja regu**<br>![Rencana kerja regu](docs/screenshots/alur/23-kab-rencana.png) |
+| **Arahan atasan**<br>![Arahan atasan](docs/screenshots/alur/24-kab-supervisi.png) | **Estimasi anggaran**<br>![Estimasi anggaran](docs/screenshots/alur/25-kab-anggaran.png) |
+| **Kinerja & target**<br>![Kinerja & target](docs/screenshots/alur/26-kab-kinerja.png) | **Rekap & cetak**<br>![Rekap & cetak](docs/screenshots/alur/27-kab-rekap.png) |
 
 ### 11. Admin Provinsi: semua menu
 
 |   |   |
 |:-:|:-:|
-| **Ringkasan provinsi**<br>![Ringkasan provinsi](submission/screenshots/alur/40-prov-ringkasan.png) | **Pantau laporan**<br>![Pantau laporan](submission/screenshots/alur/41-prov-antrean.png) |
-| **Peta wilayah**<br>![Peta wilayah](submission/screenshots/alur/42-prov-peta.png) | **Arahan dari pusat**<br>![Arahan dari pusat](submission/screenshots/alur/43-prov-arahan-pusat.png) |
-| **Arahan ke kab/kota**<br>![Arahan ke kab/kota](submission/screenshots/alur/44-prov-supervisi.png) | **Admin kab/kota**<br>![Admin kab/kota](submission/screenshots/alur/45-prov-admin.png) |
-| **Peringkat kab/kota**<br>![Peringkat kab/kota](submission/screenshots/alur/46-prov-peringkat.png) | **Kerentanan sosial**<br>![Kerentanan sosial](submission/screenshots/alur/47-prov-kerentanan.png) |
-| **Kebutuhan anggaran**<br>![Kebutuhan anggaran](submission/screenshots/alur/48-prov-anggaran.png) | **Kinerja provinsi**<br>![Kinerja provinsi](submission/screenshots/alur/49-prov-kinerja.png) |
-| **Rekap & cetak**<br>![Rekap & cetak](submission/screenshots/alur/50-prov-rekap.png) |   |
+| **Ringkasan provinsi**<br>![Ringkasan provinsi](docs/screenshots/alur/40-prov-ringkasan.png) | **Pantau laporan**<br>![Pantau laporan](docs/screenshots/alur/41-prov-antrean.png) |
+| **Peta wilayah**<br>![Peta wilayah](docs/screenshots/alur/42-prov-peta.png) | **Arahan dari pusat**<br>![Arahan dari pusat](docs/screenshots/alur/43-prov-arahan-pusat.png) |
+| **Arahan ke kab/kota**<br>![Arahan ke kab/kota](docs/screenshots/alur/44-prov-supervisi.png) | **Admin kab/kota**<br>![Admin kab/kota](docs/screenshots/alur/45-prov-admin.png) |
+| **Peringkat kab/kota**<br>![Peringkat kab/kota](docs/screenshots/alur/46-prov-peringkat.png) | **Kerentanan sosial**<br>![Kerentanan sosial](docs/screenshots/alur/47-prov-kerentanan.png) |
+| **Kebutuhan anggaran**<br>![Kebutuhan anggaran](docs/screenshots/alur/48-prov-anggaran.png) | **Kinerja provinsi**<br>![Kinerja provinsi](docs/screenshots/alur/49-prov-kinerja.png) |
+| **Rekap & cetak**<br>![Rekap & cetak](docs/screenshots/alur/50-prov-rekap.png) |   |
 
 ### 12. Admin Pusat: semua menu
 
 |   |   |
 |:-:|:-:|
-| **Ringkasan nasional**<br>![Ringkasan nasional](submission/screenshots/alur/60-pusat-ringkasan.png) | **Pantau laporan**<br>![Pantau laporan](submission/screenshots/alur/61-pusat-antrean.png) |
-| **Peta wilayah**<br>![Peta wilayah](submission/screenshots/alur/62-pusat-peta.png) | **Arahan ke provinsi**<br>![Arahan ke provinsi](submission/screenshots/alur/63-pusat-supervisi.png) |
-| **Admin provinsi**<br>![Admin provinsi](submission/screenshots/alur/64-pusat-admin.png) | **Peringkat provinsi**<br>![Peringkat provinsi](submission/screenshots/alur/65-pusat-peringkat.png) |
-| **Kerentanan sosial**<br>![Kerentanan sosial](submission/screenshots/alur/66-pusat-kerentanan.png) | **Kebutuhan anggaran**<br>![Kebutuhan anggaran](submission/screenshots/alur/67-pusat-anggaran.png) |
-| **Kinerja nasional**<br>![Kinerja nasional](submission/screenshots/alur/68-pusat-kinerja.png) | **Rekap & cetak**<br>![Rekap & cetak](submission/screenshots/alur/69-pusat-rekap.png) |
+| **Ringkasan nasional**<br>![Ringkasan nasional](docs/screenshots/alur/60-pusat-ringkasan.png) | **Pantau laporan**<br>![Pantau laporan](docs/screenshots/alur/61-pusat-antrean.png) |
+| **Peta wilayah**<br>![Peta wilayah](docs/screenshots/alur/62-pusat-peta.png) | **Arahan ke provinsi**<br>![Arahan ke provinsi](docs/screenshots/alur/63-pusat-supervisi.png) |
+| **Admin provinsi**<br>![Admin provinsi](docs/screenshots/alur/64-pusat-admin.png) | **Peringkat provinsi**<br>![Peringkat provinsi](docs/screenshots/alur/65-pusat-peringkat.png) |
+| **Kerentanan sosial**<br>![Kerentanan sosial](docs/screenshots/alur/66-pusat-kerentanan.png) | **Kebutuhan anggaran**<br>![Kebutuhan anggaran](docs/screenshots/alur/67-pusat-anggaran.png) |
+| **Kinerja nasional**<br>![Kinerja nasional](docs/screenshots/alur/68-pusat-kinerja.png) | **Rekap & cetak**<br>![Rekap & cetak](docs/screenshots/alur/69-pusat-rekap.png) |
 
 ---
 
@@ -665,7 +665,7 @@ migrasi SQL, constraint, dan indeks; mode demo memakai data seed di server.
 | Perlindungan AI | Endpoint AI membatasi body, waktu tunggu, permintaan/IP, keluaran token, cache, dan plafon token harian; teks keluaran diperiksa agar angka/tautan tidak mengarang fakta. | Batas biaya dan rate limiter yang ada juga berbasis proses; layanan multi-instance membutuhkan penyimpanan penghitung bersama untuk kuota global. |
 
 Untuk produksi, konfigurasi mewajibkan `JWT_SECRET` dan `INSTANSI_SANDI_DEMO`; kredensial yang ditampilkan di bagian demo adalah
-akun uji untuk juri. Detail variabel dan deployment ada di [`docs/DEVOPS.md`](docs/DEVOPS.md).
+akun uji untuk demo publik. Detail variabel dan deployment ada di [`docs/DEVOPS.md`](docs/DEVOPS.md).
 
 Jadi, alur laporan bukan “form langsung menulis ke database”. Browser mengirim permintaan; API memeriksa identitas,
 peran, yurisdiksi, dan bentuk input; `packages/core` menerapkan aturan; repository menyimpan hasil; lalu API mengirim kode
@@ -685,7 +685,7 @@ IRBI/Buku Risiko BNPB menyediakan faktor risiko, DIBI BNPB menyediakan riwayat k
 kemiskinan, dan data batas/koordinat membantu pemetaan. Nilai sumber tersedia per kab/kota, jadi kecamatan yang berada di
 kab/kota sama dapat memakai konteks resmi yang sama. Delapan kecamatan Bandung Raya menjadi pilot data asli; area lain
 yang ditandai ilustrasi **bukan klaim data BNPB/BPS**. Periode, normalisasi, serta data yang belum masuk (termasuk DIBI)
-ditampilkan agar juri dapat membedakan data aktual dan simulasi. Rincian: [docs/DATA.md](docs/DATA.md) dan
+ditampilkan agar pembaca dapat membedakan data aktual dan simulasi. Rincian: [docs/DATA.md](docs/DATA.md) dan
 [data/README.md](data/README.md).
 
 ## Metode software engineering yang dipakai
@@ -740,7 +740,7 @@ GitHub/Vercel secrets, bukan di repository. Panduan lengkap kontribusi: [CONTRIB
 [docs/API.md](docs/API.md), [docs/openapi.yaml](docs/openapi.yaml), dan
 [koleksi Postman](docs/postman/civicpulse.postman_collection.json).
 
-### Indeks dokumentasi untuk tim dan juri
+### Indeks dokumentasi
 
 | Pertanyaan | Dokumen rujukan |
 | :-- | :-- |
@@ -804,9 +804,8 @@ apps/api          Backend Hono + migrasi SQL
 packages/core     Aturan bisnis bersama (skor, status, verifikasi) + unit test
 data/             Data publik: raw → scripts → processed
 ml/               Registry model, dataset & laporan evaluasi AI
-docs/             Dokumentasi teknis, kontrak API, keputusan arsitektur (ADR)
+docs/             Dokumentasi teknis, kontrak API, ADR, screenshot
 deploy/           Skrip pemasangan server
-submission/       Berkas lomba: proposal PDF, slide, screenshot
 ```
 
 ## 🚀 Rencana pengembangan

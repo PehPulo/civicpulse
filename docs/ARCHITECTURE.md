@@ -51,8 +51,7 @@
 ├── packages/core/           Aturan bisnis bersama + unit test
 ├── data/                    raw → scripts → processed (+ schema)
 ├── ml/                      registry model, dataset evaluasi, laporan
-├── docs/                    Semua kontrak (dokumen ini dan lainnya)
-└── submission/              Berkas lomba (PDF, PPT, screenshot)
+└── docs/                    Semua kontrak (dokumen ini dan lainnya) + screenshot
 ```
 
 ## 4. Alur utama

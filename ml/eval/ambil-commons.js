@@ -11,7 +11,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 
 const DIR = fileURLToPath(new URL('./images/', import.meta.url))
-const UA = 'CivicPulse-eval/0.1 (https://github.com/PehPulo/civicpulse; evaluasi model lomba)'
+const UA = 'CivicPulse-eval/0.1 (https://github.com/PehPulo/civicpulse; evaluasi model)'
 const API = 'https://commons.wikimedia.org/w/api.php'
 const BERES = process.argv.includes('--beres')
 const PER = Number(process.env.PER_KELAS ?? (BERES ? 6 : 12))

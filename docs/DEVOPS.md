@@ -68,10 +68,9 @@ Vercel → Deployments → deploy sebelumnya → **Promote to Production** (< 1 
 - Tidak menyimpan NIK/nama/HP. `pelaporId` tidak pernah dikirim ke klien (`tampilanPublik`).
 - RLS aktif di semua tabel Supabase. Akses hanya via service key di server.
 
-## Checklist hari-H (final 28 Nov)
+## Checklist sebelum demo
 
 - [ ] `GET /health` production = 200
 - [ ] Web production terbuka di HP & laptop
 - [ ] Model AI sudah ter-cache di laptop demo
 - [ ] Build offline siap (`npm run preview`), tombol reset data demo dicoba
-- [ ] Deck & video tersimpan di Google Drive

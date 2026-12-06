@@ -1,4 +1,4 @@
-// Uji ujung-ke-ujung fitur "CCTV publik terdekat" untuk pengecek/juri.
+// Uji ujung-ke-ujung fitur "CCTV publik terdekat" untuk pengecek.
 //   1. Membuat laporan uji tepat di dekat kamera CCTV publik nyata (lewat api.js aplikasi, jadi bekerja di mode
 //      lokal maupun HTTP).
 //   2. Login sebagai admin kab/kota pemilik wilayah, membuka meja kerja laporan itu.

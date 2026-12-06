@@ -73,7 +73,7 @@ export default function Footer() {
       </div>
       <div className="border-t border-white/10">
         <div className="container-page flex flex-col gap-2 py-5 text-xs text-brand-100/60 sm:flex-row sm:justify-between">
-          <p>Prototipe untuk Web In Action — MIA 2026. Bukan situs resmi pemerintah.</p>
+          <p>Prototipe. Bukan situs resmi pemerintah.</p>
           <p>Data di luar Bandung Raya bersifat ilustrasi.</p>
         </div>
       </div>

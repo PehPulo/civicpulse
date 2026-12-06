@@ -1,7 +1,6 @@
 node_modules
 dist
 package-lock.json
-submission
 data/raw
 ml/eval/images
 *.md

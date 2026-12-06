@@ -1,7 +1,7 @@
 # Tentang CivicPulse
 
 > Dokumen ini menjelaskan **apa yang kita bangun dan kenapa**, dari yang paling umum sampai detail.
-> Bacaan wajib untuk semua anggota tim sebelum mengerjakan apa pun, dan bahan dasar untuk proposal, video, dan pitching.
+> Bacaan wajib untuk semua anggota tim sebelum mengerjakan apa pun, dan bahan dasar untuk presentasi dan materi publikasi.
 
 ---
 
@@ -13,17 +13,14 @@ Slogan: *Lapor Berkonteks. Setiap laporan warga punya konteks, prioritas yang bi
 
 ---
 
-## 2. Lombanya
+## 2. Fokus produk
 
 | | |
 | :-- | :-- |
-| Kompetisi | **MIA 2026** (Multimedia In Action), UPN Veteran Jakarta, tingkat nasional |
-| Cabang | **Web In Action (WIA)**: membangun website yang benar-benar berfungsi |
-| Tema | *Designing Digital Futures: Powering Public Transparency* (website yang membuat data & layanan publik lebih transparan dan bisa dipercaya) |
-| Subtema kita | **Civic Reporting & Accountability** (utama) + **Data-Driven Decision Support** (pendukung) |
-| Tenggat | Final Submission **11 Nov 2026** · 10 finalis diumumkan 21 Nov · Pitching onsite **28 Nov 2026** |
-
-**Kriteria nilai babak penyisihan:** Fungsionalitas 25% · Orisinalitas 20% · Desain 20% · Konten & Informasi 20% · Kesesuaian Tema 15%.
+| Bentuk | Website yang benar-benar berfungsi (bukan mockup): sisi warga + panel instansi berjenjang |
+| Tujuan | Membuat data & layanan publik lebih transparan dan bisa dipercaya |
+| Fokus utama | **Pelaporan warga & akuntabilitas** (civic reporting & accountability) |
+| Fokus pendukung | **Pengambilan keputusan berbasis data** (data-driven decision support) |
 
 ---
 
@@ -176,7 +173,7 @@ Semua fitur warga dan panel instansi tiga tingkat (kab/kota, provinsi, pusat) su
 
 ---
 
-## 14. Pertanyaan yang kemungkinan ditanya juri
+## 14. Pertanyaan yang sering diajukan
 
 | Pertanyaan | Jawaban singkat |
 | :-- | :-- |

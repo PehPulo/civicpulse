@@ -4,7 +4,7 @@
 
 ## Konteks
 
-Ingin memanfaatkan computer vision (kategori dari foto, cek foto verifikasi) dan LLM (ringkasan), tetapi: tanpa anggaran API, tanpa API key yang bisa bocor dari frontend, dan tema lomba menuntut **transparansi** keputusan publik.
+Ingin memanfaatkan computer vision (kategori dari foto, cek foto verifikasi) dan LLM (ringkasan), tetapi: tanpa anggaran API, tanpa API key yang bisa bocor dari frontend, dan produk ini menuntut **transparansi** keputusan publik.
 
 ## Keputusan
 
